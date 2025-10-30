@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    /* min-width: 100vw; */
+    min-height: 100vh;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+flex-direction: column;
+    
+}
+.heading{
+    font-size: 2rem;
+    margin: 6vh;
+    
+    border: 7px dashed rgb(1,17,160);
+    border-radius:20px ;
+    padding: 2vh 4vw;
+
+}
+            
+.class-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.card{
+    width: 400px;
+    height:max-content;
+    margin: 1rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    align-items: center;
+    box-shadow: rgba(0, 0,0, .25) 0px 3px 8px;
+}
+.image{
+    width: 380px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    
+}
+.tour-details{
+    margin:1rem 0rem;
+    gap: 1rem;
+   
+   
+    text-align: start;
+}
+.price{
+    color: rgb(3, 174, 3);
+}
+.info{
+    margin-block: 1rem;
+}
+.read-more{
+    color: blue;cursor: pointer;
+    font-weight: 500;
+}
+.button{
+    padding: .5rem 1rem;
+    width: 100%;
+    /* border: solid 1px red; */
+    border-radius: 5px;
+    cursor: pointer;
+    border: none;
+    background-color: rgb(255, 99, 71,.5);
+    font-size: 1.1rem;
+    transition: all 0.3s ease-in-out;
+    
+
+}
+.button:hover{
+    background-color: rgb(255, 99, 71);
+    color: white;
+}
+.last{
+    display: flex;
+    flex: column;
+    gap: 2rem;
+    margin: 0 auto;
+}
+.refresh{
+    padding: .5rem 1rem;
+    border-radius: 2px;
+    cursor: pointer;
+    border: none;
+    background-color: rgba(79, 80, 82, 0.5);
+    font-size: 1.1rem;
+    transition: all 0.3s ease-in-out;
+}
+.refresh:hover{
+    background-color: rgb(79, 80, 82);
+    color: white;
+}
+
+.center {
+  display: flex;
+  justify-content: center; /* centers horizontally */
+  align-items: center;     /* centers vertically */
+  height: 100vh;    
+  flex-direction:column ;       /* takes full viewport height */
+}
+
+
+
+
